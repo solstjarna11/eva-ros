@@ -2,9 +2,39 @@
 
 ## Context
 
-- Read `PLAN.md` for the current milestone and `docs/Eva_Ros_Website_Brief.md` for Eva’s goals, visual preferences and open questions. Follow the current task's scope.
-- Distinguish Eva’s requirements from proposed solutions. The brief’s sample platforms, costs, domains and copy are provisional. Record significant decisions and their rationale in the plan.
-- Keep changes small enough to review. Preserve unrelated work. Use fictional examples or approved portfolio images for prototypes. Keep private correspondence and unpublished exhibition originals out of the repository.
+Read the relevant project documentation before beginning work.
+
+### Project documentation
+
+- PLAN.md
+  Current development milestone, outstanding decisions and progress.
+
+- docs/Eva_Ros_Website_Brief.md
+  Product vision, stakeholder preferences and business objectives.
+
+- docs/REQUIREMENTS.md
+  Functional requirements, non-functional requirements, business
+  rules and release boundaries.
+
+- docs/USER_STORIES.md
+  User stories, acceptance criteria and verification scenarios.
+
+### Working principles
+
+- Follow the scope of the current task.
+- Distinguish confirmed requirements from proposed solutions.
+- Treat unresolved architectural decisions as open.
+- Reference relevant requirement and user story IDs when
+  implementing features.
+- Preserve traceability between requirements, implementation
+  and tests.
+- Record significant architectural decisions and their rationale.
+- Keep changes small enough to review.
+- Preserve unrelated work.
+- Use fictional examples or approved portfolio images for
+  prototypes.
+- Keep private correspondence and unpublished exhibition
+  originals out of the repository.
 
 ## Product constraints
 
